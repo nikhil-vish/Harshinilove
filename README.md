@@ -1,47 +1,35 @@
-# Valentine's Day Interactive Website (CodeKage)
+# Wedding Invitation — Saurabh Weds Kajal
 
-Thank you to [@mewtru](https://instagram.com/mewtru) for the video idea!
-
-This code was completely created from scratch! utilising Tailwind CSS!
-
-Make this Valentine's Day unforgettable with a charming and interactive web experience. This website allows you to ask the big question, "Will you be my Valentine?" in a unique and playful manner. With cute GIFs that change with responses and dynamic "Yes" and "No" buttons, it's designed to bring a smile and possibly a "Yes!" to someone special.
+An elegant, interactive wedding invitation website for **Saurabh & Kajal**, built with HTML, Tailwind CSS, and JavaScript.
 
 ## Features
 
-- **Interactive Buttons**: Engage with "Yes" and "No" buttons that dynamically respond to user input.
-- **Cute GIFs**: Enjoy a selection of heartwarming GIFs that change based on the user's interaction.
-- **Tailwind CSS**: Stylish design and responsive layout powered by Tailwind CSS for a modern and mobile-friendly interface.
-- **JavaScript Magic**: Experience the joy of interaction with JavaScript that brings the website to life.
-
-## How It Works
-
-- The user is greeted with a cute GIF and the question "Will you be my Valentine?".
-- Responding "No" changes the GIF and modifies the size and text of the buttons, adding a playful element to convince the user to reconsider.
-- A "Yes" click celebrates the moment with a special GIF and triggers a confetti animation, hiding the response buttons.
+- **Wedding Invitation**: Beautifully styled card with the couple's names, wedding date, venue, and reception time.
+- **Celebration Animation**: Clicking "RSVP Now" triggers a confetti celebration.
+- **Tailwind CSS**: Stylish, responsive design powered by Tailwind CSS via CDN.
+- **JavaScript**: Lightweight interactivity with canvas-confetti.
 
 ## Setup
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/CodeKageHQ/Ask-out-your-Valentine
-   ```
-3. Open ```index.html``` in your browser to view the website.
+1. Clone or download this repository.
+2. Open `index.html` in your browser.
 
-No additional setup is required, as Tailwind CSS is included via CDN and JavaScript is embedded within the HTML.
+No build step is required — Tailwind CSS and JavaScript are loaded via CDN.
+
+## Customize
+
+Edit `index.html` to update:
+- The wedding date, venue, and reception time
+- The couple's names
+- The image in `./images/`
 
 ## Technologies Used
 
 - HTML5
 - Tailwind CSS
 - JavaScript
-- [canvas-confetti](https://www.npmjs.com/package/canvas-confetti) for the confetti effect
-
-## Contributions
-
-Feel the love? Contributions are welcome! Whether it's a new GIF suggestion, design improvements, or code optimisation, feel free to fork the repository and submit a pull request.
+- [canvas-confetti](https://www.npmjs.com/package/canvas-confetti)
 
 ## License
 
-This project is open source and available under [MIT License](LICENSE).
-
-Happy Valentine's Day! Let's spread the love ❤️.
+MIT License

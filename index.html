@@ -3,93 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Valentines Day</title>
+  <title>Wedding Invitation — Saurabh Weds Kajal</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
   <style>
     .gradient-background {
       background: rgb(255, 208, 229);
       background: linear-gradient(180deg, rgba(255, 208, 229, 1) 0%, rgba(255, 232, 242, 1) 36%, rgba(255, 255, 255, 1) 100%);
     }
-
-    .bounce2 {
-      animation: bounce2 2s ease infinite;
-    }
-
-    @keyframes bounce2 {
-      0%, 20%, 50%, 80%, 100% {
-        transform: translateY(0);
-      }
-      40% {
-        transform: translateY(-20px);
-      }
-      60% {
-        transform: translateY(-10px);
-      }
-    }
+    .script-font { font-family: 'Great Vibes', cursive; }
   </style>
 </head>
 <body class="gradient-background">
-  <div class="flex items-center justify-center h-screen">
-    <div class="flex flex-col items-center p-4">
-      <img id="imageDisplay" src="./images/image1.gif" alt="Cute kitten with flowers" class="rounded-md h-[300px]" style="object-fit: cover;" />
-      <h2 id="valentineQuestion" class="text-4xl font-bold italic text-[#bd1e59] my-4">Will you be my Valentine Harshini Jagarapu from Vizag?</h2>
-      <div class="flex gap-4 pt-[20px] items-center" id="responseButtons">
-        <button id="yesButton"
-          class="bounce2 inline-flex items-center justify-center whitespace-nowrap rounded-md text-[20px] font-medium disabled:pointer-events-none disabled:opacity-50 hover:bg-green-400 min-h-12 min-w-[75px] px-4 py-2 bg-green-500 text-white transition">
-          Yes
-        </button>
-        <button id="noButton"
-          class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-[20px] font-medium transition disabled:pointer-events-none disabled:opacity-50 hover:bg-red-700 h-12 min-w-[75px] w-auto px-4 py-2 bg-red-500 text-white">
-          No
+  <div class="flex items-center justify-center min-h-screen p-6">
+    <div class="max-w-2xl w-full bg-white/80 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-xl border border-white/50 text-center">
+      <div class="mb-6">
+        <div class="text-rose-500 font-medium tracking-widest uppercase text-sm mb-2">You're Invited</div>
+        <h1 class="script-font text-5xl md:text-7xl text-[#bd1e59] mb-2">Saurabh &amp; Kajal</h1>
+        <h2 class="text-2xl md:text-3xl text-rose-600 font-semibold">are getting married</h2>
+      </div>
+
+      <img id="imageDisplay" src="./istockphoto-1127706701-612x612.jpg" alt="Wedding celebration" class="rounded-xl h-64 md:h-80 w-full object-cover mb-8 shadow-lg" />
+
+      <div class="space-y-6 text-gray-700">
+        <div class="flex items-center justify-center gap-3 text-xl">
+          <svg class="w-6 h-6 text-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+          <span>Thursday, 03-12-2026</span>
+        </div>
+        <div class="flex items-center justify-center gap-3 text-xl">
+          <svg class="w-6 h-6 text-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          <span>Adishakti Utsav Vatika</span>
+        </div>
+        <div class="flex items-center justify-center gap-3 text-xl">
+          <svg class="w-6 h-6 text-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          <span>Wedding Starts at 7:00 pm</span>
+        </div>
+      </div>
+
+      <div class="mt-10">
+        <button onclick="celebrate()" class="inline-flex items-center justify-center whitespace-nowrap rounded-full text-[20px] font-medium min-h-12 min-w-[75px] px-8 py-3 bg-[#bd1e59] text-white transition hover:bg-rose-700 shadow-lg">
+          RSVP Now
         </button>
       </div>
+
+      <p class="mt-8 text-sm text-gray-500 italic">With love, Saurabh &amp; Kajal</p>
     </div>
   </div>
 
   <script type="module">
     import confetti from 'https://cdn.skypack.dev/canvas-confetti';
-    const yesButton = document.getElementById('yesButton');
-    const noButton = document.getElementById('noButton');
-    const imageDisplay = document.getElementById('imageDisplay');
-    const valentineQuestion = document.getElementById('valentineQuestion');
-    const responseButtons = document.getElementById('responseButtons');
-  
-    let noClickCount = 0;
-    let buttonHeight = 48; // Starting height in pixels
-    let buttonWidth = 80;
-    let fontSize = 20; // Starting font size in pixels
-    const imagePaths = [
-      "./images/image1.gif",
-      "./images/image2.gif",
-      "./images/image3.gif",
-      "./images/image4.gif",
-      "./images/image5.gif",
-      "./images/image6.gif",
-      "./images/image7.gif"
-    ];
-  
-    noButton.addEventListener('click', function() {
-      if (noClickCount < 9) {
-        noClickCount++;
-        imageDisplay.src = imagePaths[noClickCount];
-        buttonHeight += 25; // Increase height by 5px on each click
-        buttonWidth += 25;
-        fontSize += 10; // Increase font size by 1px on each click
-        yesButton.style.height = `${buttonHeight}px`; // Update button height
-        yesButton.style.width = `${buttonWidth}px`;
-        yesButton.style.fontSize = `${fontSize}px`; // Update font size
-        if (noClickCount < 10) {
-          noButton.textContent = ["NO is NOT an Option", "Jagu meri jaan maan jao", "Attitude dhikaungi", "Pagli ye sb kya hai", "Chal Cheeji dilaunga", "Chalo maan gyi badhiya hai", "Nhi maani?", "Mohit ki AP ho jayegi", "Maan jao yr :(", "ARRE MAAN JAYEGI MUJHE PATA HAI"][noClickCount];
-        }
-      }
-    });
-  
-    yesButton.addEventListener('click', () => {
-      imageDisplay.src = './images/image7.gif'; // Change to image7.gif
-      valentineQuestion.textContent = "Yayyy!! Gonna be best weekend in PUNE :3"; // Change the question text
-      responseButtons.style.display = 'none'; // Hide both buttons
-      confetti(); // Trigger confetti animation
-    });
-  </script>  
+    function celebrate() {
+      confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
+    }
+  </script>
 </body>
 </html>
